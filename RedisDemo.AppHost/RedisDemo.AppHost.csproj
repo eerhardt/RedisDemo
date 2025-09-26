@@ -1,0 +1,24 @@
+<Project Sdk="Microsoft.NET.Sdk">
+
+  <Sdk Name="Aspire.AppHost.Sdk" Version="9.5.0" />
+
+  <PropertyGroup>
+    <OutputType>Exe</OutputType>
+    <TargetFramework>net9.0</TargetFramework>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <Nullable>enable</Nullable>
+    <UserSecretsId>498fdb1f-43bd-4cf5-b40a-4f152fff77ee</UserSecretsId>
+    <NoWarn>$(NoWarn);ASPIREAZUREREDIS001</NoWarn>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <ProjectReference Include="..\RedisDemo.ApiService\RedisDemo.ApiService.csproj" />
+    <ProjectReference Include="..\RedisDemo.Web\RedisDemo.Web.csproj" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <PackageReference Include="Aspire.Hosting.AppHost" Version="9.5.0" />
+    <PackageReference Include="Aspire.Hosting.Azure.Redis" Version="9.5.0" />
+  </ItemGroup>
+
+</Project>

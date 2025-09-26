@@ -1,0 +1,42 @@
+﻿Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.8.0.0
+MinimumVisualStudioVersion = 17.8.0.0
+Project("{9A19103F-16F7-4668-BE54-9A1E7A4F7556}") = "RedisDemo.AppHost", "RedisDemo.AppHost\RedisDemo.AppHost.csproj", "{1D115D47-A09B-4224-81C6-B0831D80B5CA}"
+EndProject
+Project("{9A19103F-16F7-4668-BE54-9A1E7A4F7556}") = "RedisDemo.ServiceDefaults", "RedisDemo.ServiceDefaults\RedisDemo.ServiceDefaults.csproj", "{5547AD89-D46E-4E86-8675-81839CCB0774}"
+EndProject
+Project("{9A19103F-16F7-4668-BE54-9A1E7A4F7556}") = "RedisDemo.ApiService", "RedisDemo.ApiService\RedisDemo.ApiService.csproj", "{32342D34-DB56-4EE4-9093-718C6AFB8801}"
+EndProject
+Project("{9A19103F-16F7-4668-BE54-9A1E7A4F7556}") = "RedisDemo.Web", "RedisDemo.Web\RedisDemo.Web.csproj", "{BF6CE8F1-E300-4B40-813D-9F4B7DB1CD5A}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{1D115D47-A09B-4224-81C6-B0831D80B5CA}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{1D115D47-A09B-4224-81C6-B0831D80B5CA}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{1D115D47-A09B-4224-81C6-B0831D80B5CA}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{1D115D47-A09B-4224-81C6-B0831D80B5CA}.Release|Any CPU.Build.0 = Release|Any CPU
+		{5547AD89-D46E-4E86-8675-81839CCB0774}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{5547AD89-D46E-4E86-8675-81839CCB0774}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{5547AD89-D46E-4E86-8675-81839CCB0774}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{5547AD89-D46E-4E86-8675-81839CCB0774}.Release|Any CPU.Build.0 = Release|Any CPU
+		{32342D34-DB56-4EE4-9093-718C6AFB8801}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{32342D34-DB56-4EE4-9093-718C6AFB8801}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{32342D34-DB56-4EE4-9093-718C6AFB8801}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{32342D34-DB56-4EE4-9093-718C6AFB8801}.Release|Any CPU.Build.0 = Release|Any CPU
+		{BF6CE8F1-E300-4B40-813D-9F4B7DB1CD5A}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{BF6CE8F1-E300-4B40-813D-9F4B7DB1CD5A}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{BF6CE8F1-E300-4B40-813D-9F4B7DB1CD5A}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{BF6CE8F1-E300-4B40-813D-9F4B7DB1CD5A}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {F7E8AD24-B75A-430D-9915-5A1C547B11A6}
+	EndGlobalSection
+EndGlobal
